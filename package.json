@@ -1,0 +1,12 @@
+{
+  "name": "intelligent-web-dev-pwa",
+  "version": "1.0.0",
+  "description": "Atividade Modelos de Distribuição: Progressive Web App (PWA) em JavaScript puro.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "icones": "node scripts/gerar-icones.js"
+  },
+  "author": "Nicoli Ferreira e Matheus Mendes",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "atualizadoEm": "2026-12-06",
+  "dicas": [
+    { "titulo": "Quebre em passos pequenos", "texto": "Uma tarefa que cabe em 25 minutos é mais fácil de começar e de concluir." },
+    { "titulo": "Priorize pelo impacto", "texto": "Antes de começar o dia, marque as três tarefas que mais fazem diferença." },
+    { "titulo": "Revise no fim do dia", "texto": "Limpe as tarefas concluídas e reescreva as que ficaram vagas demais." },
+    { "titulo": "Funciona sem internet", "texto": "Estas dicas vêm do servidor, mas o Service Worker guarda uma cópia: desligue a rede e recarregue para ver." }
+  ]
+}
